@@ -1,5 +1,172 @@
 [
   {
+    "date": "2026-12-01",
+    "top_buy": [
+      {
+        "symbol": "SCB",
+        "buy_value": 1049951225.0,
+        "sell_value": 398551881.5,
+        "net_value": 651399343.5,
+        "total_value": 1448503106.5,
+        "percent_of_underlying": 36.77215817254453
+      },
+      {
+        "symbol": "CPALL",
+        "buy_value": 1070219482.5,
+        "sell_value": 795858018.75,
+        "net_value": 274361463.75,
+        "total_value": 1866077501.25,
+        "percent_of_underlying": 31.74418302179499
+      },
+      {
+        "symbol": "KTB",
+        "buy_value": 639161460.0,
+        "sell_value": 460307350.0,
+        "net_value": 178854110.0,
+        "total_value": 1099468810.0,
+        "percent_of_underlying": 29.993863000791624
+      },
+      {
+        "symbol": "KKP",
+        "buy_value": 431927400.0,
+        "sell_value": 254404700.0,
+        "net_value": 177522700.0,
+        "total_value": 686332100.0,
+        "percent_of_underlying": 37.546838865276875
+      },
+      {
+        "symbol": "BH",
+        "buy_value": 277170800.0,
+        "sell_value": 101345091.5,
+        "net_value": 175825708.5,
+        "total_value": 378515891.5,
+        "percent_of_underlying": 29.56700310727798
+      },
+      {
+        "symbol": "MINT",
+        "buy_value": 242738695.0,
+        "sell_value": 85298650.0,
+        "net_value": 157440045.0,
+        "total_value": 328037345.0,
+        "percent_of_underlying": 24.726832026274064
+      },
+      {
+        "symbol": "PTT",
+        "buy_value": 716191540.0,
+        "sell_value": 617801000.3,
+        "net_value": 98390539.70000005,
+        "total_value": 1333992540.3,
+        "percent_of_underlying": 31.796394290834066
+      },
+      {
+        "symbol": "KBANK",
+        "buy_value": 799109900.0,
+        "sell_value": 709121784.0,
+        "net_value": 89988116.0,
+        "total_value": 1508231684.0,
+        "percent_of_underlying": 39.27863899438409
+      },
+      {
+        "symbol": "BDMS",
+        "buy_value": 617026705.0,
+        "sell_value": 545095878.2,
+        "net_value": 71930826.79999995,
+        "total_value": 1162122583.2,
+        "percent_of_underlying": 40.766546056810085
+      },
+      {
+        "symbol": "HANA",
+        "buy_value": 196965730.0,
+        "sell_value": 133878264.0,
+        "net_value": 63087466.0,
+        "total_value": 330843994.0,
+        "percent_of_underlying": 14.168328815390149
+      }
+    ],
+    "top_sell": [
+      {
+        "symbol": "DELTA",
+        "buy_value": 1107945725.0,
+        "sell_value": 1524656932.0,
+        "net_value": -416711207.0,
+        "total_value": 2632602657.0,
+        "percent_of_underlying": 30.114930018590503
+      },
+      {
+        "symbol": "BBL",
+        "buy_value": 193074075.0,
+        "sell_value": 531631116.5,
+        "net_value": -338557041.5,
+        "total_value": 724705191.5,
+        "percent_of_underlying": 30.530676996693078
+      },
+      {
+        "symbol": "PTTEP",
+        "buy_value": 408317500.0,
+        "sell_value": 712335162.0,
+        "net_value": -304017662.0,
+        "total_value": 1120652662.0,
+        "percent_of_underlying": 30.9520055326372
+      },
+      {
+        "symbol": "KCE",
+        "buy_value": 283982355.0,
+        "sell_value": 452422741.25,
+        "net_value": -168440386.25,
+        "total_value": 736405096.25,
+        "percent_of_underlying": 21.13807716511376
+      },
+      {
+        "symbol": "PTTGC",
+        "buy_value": 248247980.0,
+        "sell_value": 412597670.0,
+        "net_value": -164349690.0,
+        "total_value": 660845650.0,
+        "percent_of_underlying": 30.556554250751816
+      },
+      {
+        "symbol": "CPF",
+        "buy_value": 126775785.0,
+        "sell_value": 263790060.0,
+        "net_value": -137014275.0,
+        "total_value": 390565845.0,
+        "percent_of_underlying": 32.29520012760204
+      },
+      {
+        "symbol": "IVL",
+        "buy_value": 135863610.0,
+        "sell_value": 262591495.0,
+        "net_value": -126727885.0,
+        "total_value": 398455105.0,
+        "percent_of_underlying": 29.150696427153882
+      },
+      {
+        "symbol": "ADVANC",
+        "buy_value": 578670600.0,
+        "sell_value": 679477992.0,
+        "net_value": -100807392.0,
+        "total_value": 1258148592.0,
+        "percent_of_underlying": 31.55498959244727
+      },
+      {
+        "symbol": "AOT",
+        "buy_value": 264806925.0,
+        "sell_value": 343566309.75,
+        "net_value": -78759384.75,
+        "total_value": 608373234.75,
+        "percent_of_underlying": 21.191764442377025
+      },
+      {
+        "symbol": "CPN",
+        "buy_value": 107262100.0,
+        "sell_value": 165176200.0,
+        "net_value": -57914100.0,
+        "total_value": 272438300.0,
+        "percent_of_underlying": 37.8195521442852
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "top_buy": [
       {
@@ -4839,173 +5006,6 @@
         "net_value": -127624556.0,
         "total_value": 1707356644.0,
         "percent_of_underlying": 28.339757559922052
-      }
-    ]
-  },
-  {
-    "date": "2026-10-19",
-    "top_buy": [
-      {
-        "symbol": "PTTEP",
-        "buy_value": 1645259350.0,
-        "sell_value": 775398470.0,
-        "net_value": 869860880.0,
-        "total_value": 2420657820.0,
-        "percent_of_underlying": 37.550410623516726
-      },
-      {
-        "symbol": "BDMS",
-        "buy_value": 668416360.0,
-        "sell_value": 265839848.0,
-        "net_value": 402576512.0,
-        "total_value": 934256208.0,
-        "percent_of_underlying": 27.005560896984424
-      },
-      {
-        "symbol": "PTTGC",
-        "buy_value": 578491754.2,
-        "sell_value": 316535225.0,
-        "net_value": 261956529.20000005,
-        "total_value": 895026979.2,
-        "percent_of_underlying": 33.65542840093044
-      },
-      {
-        "symbol": "TRUE",
-        "buy_value": 908523370.0,
-        "sell_value": 736659860.0,
-        "net_value": 171863510.0,
-        "total_value": 1645183230.0,
-        "percent_of_underlying": 59.074803049924164
-      },
-      {
-        "symbol": "ADVANC",
-        "buy_value": 725185562.0,
-        "sell_value": 558867377.0,
-        "net_value": 166318185.0,
-        "total_value": 1284052939.0,
-        "percent_of_underlying": 35.94690075668595
-      },
-      {
-        "symbol": "AOT",
-        "buy_value": 571538300.0,
-        "sell_value": 444006410.0,
-        "net_value": 127531890.0,
-        "total_value": 1015544710.0,
-        "percent_of_underlying": 32.112545253953954
-      },
-      {
-        "symbol": "SAWAD",
-        "buy_value": 179732120.0,
-        "sell_value": 63001194.4,
-        "net_value": 116730925.6,
-        "total_value": 242733314.4,
-        "percent_of_underlying": 17.928292911879197
-      },
-      {
-        "symbol": "CPALL",
-        "buy_value": 393878925.5,
-        "sell_value": 287838685.0,
-        "net_value": 106040240.5,
-        "total_value": 681717610.5,
-        "percent_of_underlying": 34.1525109040503
-      },
-      {
-        "symbol": "CPN",
-        "buy_value": 234087500.0,
-        "sell_value": 128154600.0,
-        "net_value": 105932900.0,
-        "total_value": 362242100.0,
-        "percent_of_underlying": 43.69835661806764
-      },
-      {
-        "symbol": "KKP",
-        "buy_value": 303955996.0,
-        "sell_value": 201581900.0,
-        "net_value": 102374096.0,
-        "total_value": 505537896.0,
-        "percent_of_underlying": 44.598172284412854
-      }
-    ],
-    "top_sell": [
-      {
-        "symbol": "KBANK",
-        "buy_value": 555389018.0,
-        "sell_value": 1898297238.0,
-        "net_value": -1342908220.0,
-        "total_value": 2453686256.0,
-        "percent_of_underlying": 29.03864002330315
-      },
-      {
-        "symbol": "DELTA",
-        "buy_value": 855642200.0,
-        "sell_value": 1338950056.0,
-        "net_value": -483307856.0,
-        "total_value": 2194592256.0,
-        "percent_of_underlying": 37.680075969399816
-      },
-      {
-        "symbol": "KTB",
-        "buy_value": 658645050.0,
-        "sell_value": 979260297.0,
-        "net_value": -320615247.0,
-        "total_value": 1637905347.0,
-        "percent_of_underlying": 29.748263247405998
-      },
-      {
-        "symbol": "SCB",
-        "buy_value": 316432737.5,
-        "sell_value": 585866850.0,
-        "net_value": -269434112.5,
-        "total_value": 902299587.5,
-        "percent_of_underlying": 27.11166149949151
-      },
-      {
-        "symbol": "SCC",
-        "buy_value": 583995400.0,
-        "sell_value": 727377405.0,
-        "net_value": -143382005.0,
-        "total_value": 1311372805.0,
-        "percent_of_underlying": 29.291161008337443
-      },
-      {
-        "symbol": "WHA",
-        "buy_value": 149840960.36,
-        "sell_value": 260914771.0,
-        "net_value": -111073810.63999999,
-        "total_value": 410755731.36,
-        "percent_of_underlying": 29.07275052637446
-      },
-      {
-        "symbol": "TTB",
-        "buy_value": 242466955.92,
-        "sell_value": 338091031.2,
-        "net_value": -95624075.28,
-        "total_value": 580557987.12,
-        "percent_of_underlying": 36.24790363503414
-      },
-      {
-        "symbol": "GPSC",
-        "buy_value": 26578800.0,
-        "sell_value": 117517850.0,
-        "net_value": -90939050.0,
-        "total_value": 144096650.0,
-        "percent_of_underlying": 24.02490076630828
-      },
-      {
-        "symbol": "BANPU",
-        "buy_value": 37683033.0,
-        "sell_value": 128222949.3,
-        "net_value": -90539916.3,
-        "total_value": 165905982.3,
-        "percent_of_underlying": 40.831632738693514
-      },
-      {
-        "symbol": "BH",
-        "buy_value": 123329150.0,
-        "sell_value": 205760950.0,
-        "net_value": -82431800.0,
-        "total_value": 329090100.0,
-        "percent_of_underlying": 31.70748412344251
       }
     ]
   }
