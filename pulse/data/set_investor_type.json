@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-22T00:00:00+07:00",
+    "total_value_thb": 41411612705.12,
+    "investors": {
+      "institution": {
+        "buy_value_thb": 3123798205.94,
+        "sell_value_thb": 1832384822.99,
+        "net_value_thb": 1291413382.95,
+        "percent_buy_value": 7.54329040065079,
+        "percent_sell_value": 4.424809137566984
+      },
+      "proprietary": {
+        "buy_value_thb": 10512189858.36,
+        "sell_value_thb": 9562230872.07,
+        "net_value_thb": 949958986.2900009,
+        "percent_buy_value": 25.38464254752461,
+        "percent_sell_value": 23.0906990755464
+      },
+      "foreign": {
+        "buy_value_thb": 17524384540.32,
+        "sell_value_thb": 17406840290.39,
+        "net_value_thb": 117544249.9300003,
+        "percent_buy_value": 42.31756117566834,
+        "percent_sell_value": 42.033717484849056
+      },
+      "individual": {
+        "buy_value_thb": 10251240100.5,
+        "sell_value_thb": 12610156719.67,
+        "net_value_thb": -2358916619.17,
+        "percent_buy_value": 24.75450587615625,
+        "percent_sell_value": 30.45077430203755
+      }
+    }
+  },
+  {
     "date": "2026-12-21T00:00:00+07:00",
     "total_value_thb": 34678131871.76,
     "investors": {
@@ -982,40 +1016,6 @@
         "net_value_thb": 5597449893.459999,
         "percent_buy_value": 33.919752782472216,
         "percent_sell_value": 26.873231799035185
-      }
-    }
-  },
-  {
-    "date": "2026-11-05T00:00:00+07:00",
-    "total_value_thb": 86950241855.45,
-    "investors": {
-      "institution": {
-        "buy_value_thb": 7577142841.93,
-        "sell_value_thb": 6549689730.44,
-        "net_value_thb": 1027453111.4900007,
-        "percent_buy_value": 8.714343606457799,
-        "percent_sell_value": 7.532687190598618
-      },
-      "proprietary": {
-        "buy_value_thb": 5236160694.18,
-        "sell_value_thb": 6295082309.04,
-        "net_value_thb": -1058921614.8599997,
-        "percent_buy_value": 6.022019700514266,
-        "percent_sell_value": 7.239867508942907
-      },
-      "foreign": {
-        "buy_value_thb": 48858476900.2,
-        "sell_value_thb": 48819204307.6,
-        "net_value_thb": 39272592.599998474,
-        "percent_buy_value": 56.191306496219454,
-        "percent_sell_value": 56.14613975284767
-      },
-      "individual": {
-        "buy_value_thb": 25278461419.14,
-        "sell_value_thb": 25286265508.37,
-        "net_value_thb": -7804089.229999542,
-        "percent_buy_value": 29.072330196808487,
-        "percent_sell_value": 29.081305547610814
       }
     }
   }
